@@ -365,7 +365,7 @@
     <div class="container">
         <h1>🎯 Pokemon TCG Pocket Strategy Toolkit</h1>
         <p class="subtitle">
-            <strong>October 2025 Meta</strong> • Real Tournament Data • Optimal Stopping Algorithm • Customizable Analysis
+            <strong>November 2025 Meta</strong> • Real Tournament Data • Optimal Stopping Algorithm • Customizable Analysis
         </p>
         
         <div class="quick-start">
@@ -558,99 +558,141 @@
     </div>
 
     <script>
-        // 8 Meta Decks for Pokemon TCG Pocket (October 2025 Meta)
+        // 10 Meta Decks for Pokemon TCG Pocket (November 2025 Meta)
         const decks = {
-            'Suicune ex Greninja': { color: '#0077BE' },
-            'Giratina ex Darkrai ex': { color: '#4B0082' },
-            'Guzzlord ex': { color: '#2D2D2D' },
-            'Flareon ex Eevee ex': { color: '#FF6B35' },
-            'Espeon ex Sylveon ex': { color: '#9D4EDD' },
-            'Darkrai ex Arceus ex': { color: '#1a1a1a' },
-            'Buzzwole ex Pheromosa': { color: '#DC143C' },
-            'Tapu Koko ex Pikachu ex': { color: '#FFD700' }
+            'Mega Altaria ex Indeedee ex': { color: '#9DB7E8' },
+            'Mega Blaziken ex Heatmor': { color: '#FF6B35' },
+            'Hydreigon Mega Absol ex': { color: '#4B0082' },
+            'Suicune ex Greninja ex': { color: '#0077BE' },
+            'Greninja ex Suicune ex': { color: '#1E90FF' },
+            'Mega Absol ex Darkrai ex': { color: '#2D2D2D' },
+            'Magnezone Oricorio': { color: '#FFD700' },
+            'Decidueye ex Decidueye': { color: '#228B22' },
+            'Greninja Mega Absol ex': { color: '#4682B4' },
+            'Espeon ex Indeedee ex': { color: '#9D4EDD' }
         };
         
-        // 8x8 Matchup Matrix (October 2025 Meta - Real Tournament Data)
+        // 10x10 Matchup Matrix (November 2025 Meta - Real Tournament Data)
         const matchupMatrix = {
-            'Suicune ex Greninja': {
-                'Suicune ex Greninja': 48.43,
-                'Giratina ex Darkrai ex': 43.18,
-                'Guzzlord ex': 45.08,
-                'Flareon ex Eevee ex': 56.40,
-                'Espeon ex Sylveon ex': 54.78,
-                'Darkrai ex Arceus ex': 54.57,
-                'Buzzwole ex Pheromosa': 72.28,
-                'Tapu Koko ex Pikachu ex': 48.65
+            'Mega Altaria ex Indeedee ex': {
+                'Mega Altaria ex Indeedee ex': 50.00,
+                'Mega Blaziken ex Heatmor': 53.00,
+                'Hydreigon Mega Absol ex': 56.00,
+                'Suicune ex Greninja ex': 42.00,
+                'Greninja ex Suicune ex': 45.00,
+                'Mega Absol ex Darkrai ex': 52.00,
+                'Magnezone Oricorio': 39.00,
+                'Decidueye ex Decidueye': 67.00,
+                'Greninja Mega Absol ex': 61.00,
+                'Espeon ex Indeedee ex': 44.00
             },
-            'Giratina ex Darkrai ex': {
-                'Suicune ex Greninja': 53.79,
-                'Giratina ex Darkrai ex': 48.38,
-                'Guzzlord ex': 55.03,
-                'Flareon ex Eevee ex': 38.17,
-                'Espeon ex Sylveon ex': 58.80,
-                'Darkrai ex Arceus ex': 43.56,
-                'Buzzwole ex Pheromosa': 41.84,
-                'Tapu Koko ex Pikachu ex': 54.32
+            'Mega Blaziken ex Heatmor': {
+                'Mega Altaria ex Indeedee ex': 47.00,
+                'Mega Blaziken ex Heatmor': 50.00,
+                'Hydreigon Mega Absol ex': 50.00,
+                'Suicune ex Greninja ex': 52.00,
+                'Greninja ex Suicune ex': 42.00,
+                'Mega Absol ex Darkrai ex': 56.00,
+                'Magnezone Oricorio': 53.00,
+                'Decidueye ex Decidueye': 56.00,
+                'Greninja Mega Absol ex': 51.00,
+                'Espeon ex Indeedee ex': 56.00
             },
-            'Guzzlord ex': {
-                'Suicune ex Greninja': 51.70,
-                'Giratina ex Darkrai ex': 41.28,
-                'Guzzlord ex': 48.78,
-                'Flareon ex Eevee ex': 64.00,
-                'Espeon ex Sylveon ex': 79.31,
-                'Darkrai ex Arceus ex': 58.21,
-                'Buzzwole ex Pheromosa': 34.51,
-                'Tapu Koko ex Pikachu ex': 41.86
+            'Hydreigon Mega Absol ex': {
+                'Mega Altaria ex Indeedee ex': 44.00,
+                'Mega Blaziken ex Heatmor': 50.00,
+                'Hydreigon Mega Absol ex': 50.00,
+                'Suicune ex Greninja ex': 49.00,
+                'Greninja ex Suicune ex': 48.00,
+                'Mega Absol ex Darkrai ex': 44.00,
+                'Magnezone Oricorio': 64.00,
+                'Decidueye ex Decidueye': 55.00,
+                'Greninja Mega Absol ex': 44.00,
+                'Espeon ex Indeedee ex': 75.00
             },
-            'Flareon ex Eevee ex': {
-                'Suicune ex Greninja': 42.10,
-                'Giratina ex Darkrai ex': 59.95,
-                'Guzzlord ex': 33.78,
-                'Flareon ex Eevee ex': 49.12,
-                'Espeon ex Sylveon ex': 64.62,
-                'Darkrai ex Arceus ex': 46.15,
-                'Buzzwole ex Pheromosa': 55.84,
-                'Tapu Koko ex Pikachu ex': 52.27
+            'Suicune ex Greninja ex': {
+                'Mega Altaria ex Indeedee ex': 58.00,
+                'Mega Blaziken ex Heatmor': 48.00,
+                'Hydreigon Mega Absol ex': 51.00,
+                'Suicune ex Greninja ex': 50.00,
+                'Greninja ex Suicune ex': 42.00,
+                'Mega Absol ex Darkrai ex': 54.00,
+                'Magnezone Oricorio': 40.00,
+                'Decidueye ex Decidueye': 39.00,
+                'Greninja Mega Absol ex': 49.00,
+                'Espeon ex Indeedee ex': 39.00
             },
-            'Espeon ex Sylveon ex': {
-                'Suicune ex Greninja': 43.95,
-                'Giratina ex Darkrai ex': 40.77,
-                'Guzzlord ex': 20.69,
-                'Flareon ex Eevee ex': 35.38,
-                'Espeon ex Sylveon ex': 45.83,
-                'Darkrai ex Arceus ex': 32.56,
-                'Buzzwole ex Pheromosa': 52.27,
-                'Tapu Koko ex Pikachu ex': 66.67
+            'Greninja ex Suicune ex': {
+                'Mega Altaria ex Indeedee ex': 55.00,
+                'Mega Blaziken ex Heatmor': 58.00,
+                'Hydreigon Mega Absol ex': 53.00,
+                'Suicune ex Greninja ex': 58.00,
+                'Greninja ex Suicune ex': 50.00,
+                'Mega Absol ex Darkrai ex': 52.00,
+                'Magnezone Oricorio': 33.00,
+                'Decidueye ex Decidueye': 48.00,
+                'Greninja Mega Absol ex': 47.00,
+                'Espeon ex Indeedee ex': 53.00
             },
-            'Darkrai ex Arceus ex': {
-                'Suicune ex Greninja': 43.55,
-                'Giratina ex Darkrai ex': 53.33,
-                'Guzzlord ex': 38.06,
-                'Flareon ex Eevee ex': 50.00,
-                'Espeon ex Sylveon ex': 67.44,
-                'Darkrai ex Arceus ex': 50.00,
-                'Buzzwole ex Pheromosa': 33.33,
-                'Tapu Koko ex Pikachu ex': 42.31
+            'Mega Absol ex Darkrai ex': {
+                'Mega Altaria ex Indeedee ex': 48.00,
+                'Mega Blaziken ex Heatmor': 44.00,
+                'Hydreigon Mega Absol ex': 56.00,
+                'Suicune ex Greninja ex': 46.00,
+                'Greninja ex Suicune ex': 48.00,
+                'Mega Absol ex Darkrai ex': 50.00,
+                'Magnezone Oricorio': 46.00,
+                'Decidueye ex Decidueye': 38.00,
+                'Greninja Mega Absol ex': 63.00,
+                'Espeon ex Indeedee ex': 50.00
             },
-            'Buzzwole ex Pheromosa': {
-                'Suicune ex Greninja': 26.22,
-                'Giratina ex Darkrai ex': 56.12,
-                'Guzzlord ex': 62.83,
-                'Flareon ex Eevee ex': 41.56,
-                'Espeon ex Sylveon ex': 43.18,
-                'Darkrai ex Arceus ex': 60.00,
-                'Buzzwole ex Pheromosa': 48.00,
-                'Tapu Koko ex Pikachu ex': 63.64
+            'Magnezone Oricorio': {
+                'Mega Altaria ex Indeedee ex': 61.00,
+                'Mega Blaziken ex Heatmor': 47.00,
+                'Hydreigon Mega Absol ex': 36.00,
+                'Suicune ex Greninja ex': 60.00,
+                'Greninja ex Suicune ex': 67.00,
+                'Mega Absol ex Darkrai ex': 54.00,
+                'Magnezone Oricorio': 50.00,
+                'Decidueye ex Decidueye': 54.00,
+                'Greninja Mega Absol ex': 43.00,
+                'Espeon ex Indeedee ex': 29.00
             },
-            'Tapu Koko ex Pikachu ex': {
-                'Suicune ex Greninja': 51.35,
-                'Giratina ex Darkrai ex': 45.68,
-                'Guzzlord ex': 58.14,
-                'Flareon ex Eevee ex': 47.73,
-                'Espeon ex Sylveon ex': 33.33,
-                'Darkrai ex Arceus ex': 57.69,
-                'Buzzwole ex Pheromosa': 36.36,
-                'Tapu Koko ex Pikachu ex': 43.75
+            'Decidueye ex Decidueye': {
+                'Mega Altaria ex Indeedee ex': 33.00,
+                'Mega Blaziken ex Heatmor': 44.00,
+                'Hydreigon Mega Absol ex': 45.00,
+                'Suicune ex Greninja ex': 61.00,
+                'Greninja ex Suicune ex': 52.00,
+                'Mega Absol ex Darkrai ex': 62.00,
+                'Magnezone Oricorio': 46.00,
+                'Decidueye ex Decidueye': 50.00,
+                'Greninja Mega Absol ex': 44.00,
+                'Espeon ex Indeedee ex': 21.00
+            },
+            'Greninja Mega Absol ex': {
+                'Mega Altaria ex Indeedee ex': 39.00,
+                'Mega Blaziken ex Heatmor': 49.00,
+                'Hydreigon Mega Absol ex': 56.00,
+                'Suicune ex Greninja ex': 51.00,
+                'Greninja ex Suicune ex': 53.00,
+                'Mega Absol ex Darkrai ex': 37.00,
+                'Magnezone Oricorio': 57.00,
+                'Decidueye ex Decidueye': 56.00,
+                'Greninja Mega Absol ex': 50.00,
+                'Espeon ex Indeedee ex': 47.00
+            },
+            'Espeon ex Indeedee ex': {
+                'Mega Altaria ex Indeedee ex': 56.00,
+                'Mega Blaziken ex Heatmor': 44.00,
+                'Hydreigon Mega Absol ex': 25.00,
+                'Suicune ex Greninja ex': 61.00,
+                'Greninja ex Suicune ex': 47.00,
+                'Mega Absol ex Darkrai ex': 50.00,
+                'Magnezone Oricorio': 71.00,
+                'Decidueye ex Decidueye': 79.00,
+                'Greninja Mega Absol ex': 53.00,
+                'Espeon ex Indeedee ex': 50.00
             }
         };
         
